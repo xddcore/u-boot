@@ -68,3 +68,13 @@
 &usbphy {
 	status = "okay";
 };
+
+&spi0 {
+	status = "okay";
+	pinctrl-0 = <&spi0_pc_pins>;
+	pinctrl-names = "default";
+};
+
+&spi1 {
+	status = "okay";
+};
